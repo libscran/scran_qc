@@ -1007,7 +1007,7 @@ void per_cell_qc_metrics(
     if (mat.prefer_rows()) {
         per_cell_qc_metrics_running(mat, subsets, output, options);
     } else {
-        if (mat.sparse()) {
+        if (mat.is_sparse()) {
             per_cell_qc_metrics_direct_sparse(mat, subsets, output, options);
         } else {
             per_cell_qc_metrics_direct_dense(mat, subsets, output, options);

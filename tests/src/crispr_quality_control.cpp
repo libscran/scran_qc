@@ -35,7 +35,7 @@ TEST_F(CrisprQualityControlMetricsTest, Basic) {
 
     size_t NR = mat->nrow(), NC = mat->ncol();
     std::vector<int> best(NC);
-    auto ext = mat->dense_column();
+    auto ext = mat->dense(false, tatami::Options());
     std::vector<double> buffer(NR);
     for (size_t c = 0; c < NC; ++c) {
         auto ptr = ext->fetch(c, buffer.data());
