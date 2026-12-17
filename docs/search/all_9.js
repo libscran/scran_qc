@@ -1,5 +1,6 @@
 var searchData=
 [
-  ['log_0',['log',['../structscran__qc_1_1ChooseFilterThresholdsOptions.html#a7896ba64781d12a2153a0cbbda3b10d0',1,'scran_qc::ChooseFilterThresholdsOptions']]],
-  ['lower_1',['lower',['../structscran__qc_1_1ChooseFilterThresholdsOptions.html#aea53830ac78cf9d215f3eb19bb4387cf',1,'scran_qc::ChooseFilterThresholdsOptions::lower'],['../structscran__qc_1_1ChooseFilterThresholdsResults.html#a27c8b98d48b9ad6b650909785e0c2cea',1,'scran_qc::ChooseFilterThresholdsResults::lower']]]
+  ['length_0',['length',['https://tatami-inc.github.io/tatami/classtatami_1_1MyopicDenseWrapper.html#a2636499424995567cc11cbc20ff0e75e',1,'tatami::MyopicDenseWrapper::length()'],['https://tatami-inc.github.io/tatami/classtatami_1_1MyopicSparseWrapper.html#a85913bac94c2c219d23fbddba5e9e1d0',1,'tatami::MyopicSparseWrapper::length()'],['https://tatami-inc.github.io/tatami/classtatami_1_1OracularDenseWrapper.html#a33a9d912dac2585cabe153bd3d31aaed',1,'tatami::OracularDenseWrapper::length()'],['https://tatami-inc.github.io/tatami/classtatami_1_1OracularSparseWrapper.html#a9b9450db2730ab9bd18183705b4a3c9c',1,'tatami::OracularSparseWrapper::length()']]],
+  ['log_1',['log',['../structscran__qc_1_1ChooseFilterThresholdsOptions.html#a7896ba64781d12a2153a0cbbda3b10d0',1,'scran_qc::ChooseFilterThresholdsOptions']]],
+  ['lower_2',['lower',['../structscran__qc_1_1ChooseFilterThresholdsOptions.html#aea53830ac78cf9d215f3eb19bb4387cf',1,'scran_qc::ChooseFilterThresholdsOptions::lower'],['../structscran__qc_1_1ChooseFilterThresholdsResults.html#a27c8b98d48b9ad6b650909785e0c2cea',1,'scran_qc::ChooseFilterThresholdsResults::lower']]]
 ];

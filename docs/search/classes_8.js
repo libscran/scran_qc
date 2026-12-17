@@ -1,10 +1,8 @@
 var searchData=
 [
-  ['options_0',['Options',['https://tatami-inc.github.io/tatami/structtatami_1_1Options.html',1,'tatami']]],
-  ['oracle_1',['Oracle',['https://tatami-inc.github.io/tatami/classtatami_1_1Oracle.html',1,'tatami']]],
-  ['oracle_3c_20index_5f_20_3e_2',['Oracle&lt; Index_ &gt;',['https://tatami-inc.github.io/tatami/classtatami_1_1Oracle.html',1,'tatami']]],
-  ['oraculardenseextractor_3',['OracularDenseExtractor',['https://tatami-inc.github.io/tatami/classtatami_1_1OracularDenseExtractor.html',1,'tatami']]],
-  ['oraculardenseextractor_3c_20value_5f_2c_20index_5f_20_3e_4',['OracularDenseExtractor&lt; Value_, Index_ &gt;',['https://tatami-inc.github.io/tatami/classtatami_1_1OracularDenseExtractor.html',1,'tatami']]],
-  ['oracularsparseextractor_5',['OracularSparseExtractor',['https://tatami-inc.github.io/tatami/classtatami_1_1OracularSparseExtractor.html',1,'tatami']]],
-  ['oracularsparseextractor_3c_20value_5f_2c_20index_5f_20_3e_6',['OracularSparseExtractor&lt; Value_, Index_ &gt;',['https://tatami-inc.github.io/tatami/classtatami_1_1OracularSparseExtractor.html',1,'tatami']]]
+  ['percellqcmetricsbuffers_0',['PerCellQcMetricsBuffers',['../structscran__qc_1_1PerCellQcMetricsBuffers.html',1,'scran_qc']]],
+  ['percellqcmetricsoptions_1',['PerCellQcMetricsOptions',['../structscran__qc_1_1PerCellQcMetricsOptions.html',1,'scran_qc']]],
+  ['percellqcmetricsresults_2',['PerCellQcMetricsResults',['../structscran__qc_1_1PerCellQcMetricsResults.html',1,'scran_qc']]],
+  ['pseudooraculardenseextractor_3',['PseudoOracularDenseExtractor',['https://tatami-inc.github.io/tatami/structtatami_1_1PseudoOracularDenseExtractor.html',1,'tatami']]],
+  ['pseudooracularsparseextractor_4',['PseudoOracularSparseExtractor',['https://tatami-inc.github.io/tatami/structtatami_1_1PseudoOracularSparseExtractor.html',1,'tatami']]]
 ];
